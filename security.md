@@ -184,6 +184,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Path of Exile 2 · Updated 2026-12-05 · Shared under the MIT License*
+*Path of Exile 2 · Updated 2026-12-06 · Shared under the MIT License*
 
-<!-- rev 2026-12-05 -->
+<!-- rev 2026-12-06 -->
